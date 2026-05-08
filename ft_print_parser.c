@@ -6,16 +6,14 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/08 13:15:54 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/08 13:38:52 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/08 13:55:18 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-void	ft_format(const char *str, va_list arg)
+void	ft_search(const char *str, va_list arg)
 {
-	char	*base;
-
 	if (*str == 'c')
 		ft_putchar(va_arg(arg, int));
 	else if (*str == '%')

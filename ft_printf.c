@@ -6,11 +6,11 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 12:35:36 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/08 13:18:52 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/08 13:53:01 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "printf.h"
+#include "ft_printf.h"
 #include <stdarg.h>
 #include <stdio.h>
 #include <unistd.h>
@@ -37,7 +37,7 @@ int	ft_printf(const char *format, ...)
 	{
 		if (format[i] == '%' && format[i + 1])
 		{
-			ft_format(&format[i + 1], arg);
+			ft_search(&format[i + 1], arg);
 			i++;
 		}
 		else

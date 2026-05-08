@@ -4,7 +4,7 @@
 NAME		= libftprintf.a
 
 CC			= cc
-CFLAGS		= -Werror -Wall - Wextra -g
+CFLAGS		= -Werror -Wall -Wextra -g
 HEADER		= ft_printf.h
 
 #----Source_Files----#
@@ -26,11 +26,11 @@ all: $(NAME)
 $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
 
-%.o:%.c $(HEADER)
+%.o: %.c $(HEADER)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -fr $(OBJS)
+	rm -f $(OBJS)
 
 fclean: clean
 	rm -f $(NAME)
