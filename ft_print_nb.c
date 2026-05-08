@@ -6,7 +6,7 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/08 13:15:59 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/08 13:38:29 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/08 18:43:49 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	ft_putnbr(long nb)
 {
 	if (nb < 0)
 	{
-		nb *= -1;
+		nb = -nb;
 		ft_putchar('-');
 	}
 	if (nb > 9)
@@ -24,7 +24,7 @@ void	ft_putnbr(long nb)
 	ft_putchar((nb % 10) + '0');
 }
 
-void	ft_putusnbr(unsigned int nb)
+void	ft_putusnbr(unsigned long nb)
 {
 	if (nb > 9)
 		ft_putusnbr(nb / 10);

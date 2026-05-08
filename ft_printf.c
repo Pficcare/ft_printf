@@ -6,7 +6,7 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 12:35:36 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/08 14:14:07 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/08 18:52:06 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,34 +15,38 @@
 #include <stdio.h>
 #include <unistd.h>
 
-int	ft_putchar(char c)
+int increment_count(int value)
 {
-	static long	count;
-
-	count++;
-	write(1, &c, 1);
+	static int	count;
+	
+	count += value;
 	return (count);
+}
+
+void	ft_putchar(char c)
+{
+	write(1, &c, 1);
+	increment_count(1);
 }
 
 int	ft_printf(const char *format, ...)
 {
-	int		i;
-	int		count;
 	va_list	arg;
+	int		i;
 
 	i = 0;
-	count = 0;
 	va_start(arg, format);
 	while (format[i])
 	{
-		if (format[i] == '%' && format[i + 1])
+		if (format[i] == '%')
 		{
-			ft_search(&format[i + 1], arg);
 			i++;
+			ft_search(&format[i], arg);
 		}
-		else
-			count = ft_putchar(format[i]);
+		else 
+			ft_putchar(format[i]);
 		i++;
 	}
-	return (count);
+	va_end(arg);
+	return (increment_count(0));
 }

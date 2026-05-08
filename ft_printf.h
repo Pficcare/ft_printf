@@ -6,7 +6,7 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/08 13:22:06 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/08 14:03:52 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/08 18:51:39 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@
 # include <stdarg.h>
 # include <stdio.h>
 # include <unistd.h>
+# include <limits.h>
 
 /*-----Base_definition-----*/
 
@@ -27,10 +28,11 @@
 void	ft_search(const char *str, va_list arg);
 int		ft_printf(const char *format, ...);
 void	ft_puthex(unsigned long nb, char *base);
+void	ft_printptr(unsigned long nb);
 int		ft_strlen(const char *str);
-void	ft_putusnbr(unsigned int nb);
+void	ft_putusnbr(unsigned long nb);
 void	ft_putnbr(long nb);
 void	ft_putstr(char *str);
-int		ft_putchar(char c);
+void	ft_putchar(char c);
 
 #endif
