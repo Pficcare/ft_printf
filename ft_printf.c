@@ -6,7 +6,7 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 12:35:36 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/08 18:52:06 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/11 14:58:49 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,10 @@
 #include <stdio.h>
 #include <unistd.h>
 
-int increment_count(int value)
+int	increment_count(int value)
 {
 	static int	count;
-	
+
 	count += value;
 	return (count);
 }
@@ -43,7 +43,7 @@ int	ft_printf(const char *format, ...)
 			i++;
 			ft_search(&format[i], arg);
 		}
-		else 
+		else
 			ft_putchar(format[i]);
 		i++;
 	}
