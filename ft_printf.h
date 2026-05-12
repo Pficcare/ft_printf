@@ -6,7 +6,7 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/08 13:22:06 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/08 18:51:39 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/12 15:10:57 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@
 void	ft_search(const char *str, va_list arg);
 int		ft_printf(const char *format, ...);
 void	ft_puthex(unsigned long nb, char *base);
-void	ft_printptr(unsigned long nb);
+void	ft_printptr(unsigned long nb, char *base);
 int		ft_strlen(const char *str);
 void	ft_putusnbr(unsigned long nb);
 void	ft_putnbr(long nb);

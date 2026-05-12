@@ -6,7 +6,7 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/08 13:15:54 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/11 20:09:15 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/12 15:10:17 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,5 +29,5 @@ void	ft_search(const char *str, va_list arg)
 	else if (*str == 'X')
 		ft_puthex(va_arg(arg, unsigned int), BASE16X);
 	else if (*str == 'p')
-		ft_printptr(va_arg(arg, unsigned long));
+		ft_printptr(va_arg(arg, unsigned long), BASE16);
 }

@@ -6,7 +6,7 @@
 /*   By: pficcare <pficcare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/08 13:16:04 by pficcare          #+#    #+#             */
-/*   Updated: 2026/05/11 15:00:24 by pficcare         ###   ########.fr       */
+/*   Updated: 2026/05/12 15:10:40 by pficcare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,11 +23,8 @@ void	ft_puthex(unsigned long nb, char *base)
 	ft_putchar(base[nb % len]);
 }
 
-void	ft_printptr(unsigned long nb)
+void	ft_printptr(unsigned long nb, char *base)
 {
-	char	*base;
-
-	base = "0123456789abcdef";
 	if (!nb)
 	{
 		ft_putstr("(nil)");
